@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/itsthanush/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/itsthanush/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/itsthanush/LeetCode/tree/master/0389-find-the-difference) |
+| [0412-fizz-buzz](https://github.com/itsthanush/LeetCode/tree/master/0412-fizz-buzz) |
 | [0796-rotate-string](https://github.com/itsthanush/LeetCode/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/itsthanush/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/itsthanush/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/itsthanush/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/itsthanush/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/itsthanush/LeetCode/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/itsthanush/LeetCode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/itsthanush/LeetCode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/itsthanush/LeetCode/tree/master/0877-stone-game) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/itsthanush/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/itsthanush/LeetCode/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/itsthanush/LeetCode/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/itsthanush/LeetCode/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/itsthanush/LeetCode/tree/master/0867-transpose-matrix) |
 | [2390-removing-stars-from-a-string](https://github.com/itsthanush/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsthanush/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
