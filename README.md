@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/itsthanush/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/itsthanush/LeetCode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/itsthanush/LeetCode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/itsthanush/LeetCode/tree/master/1741-find-total-time-spent-by-each-employee) |
 ## Z Algorithm
 |  |
 | ------- |
